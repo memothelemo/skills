@@ -11,6 +11,7 @@ them at your own risk.
 | Skill | Description |
 |-------|-------------|
 | [`documentator`](skills/documentator/SKILL.md) | This skill allows coding agents to write or revise project documentation, preferably in a third-person view, while maintaining the author's voice and word choices. It also reduces the chance of common AI writing habits, which make my head hurt while reading their documentation. |
+| [`human-code`](skills/human-code/SKILL.md) | This skill allows coding agents to write, refactor, or review code so it reads like a careful human engineer wrote it, with small focused files, clear names, and comments that explain why instead of repeating the code. Documentation comments are left to `documentator`. |
 
 When using the `documentator` skill, it is *assumed* that you are responsible for making sure the
 documentation feels right for you, because this skill imitates my documentation style. You are allowed
