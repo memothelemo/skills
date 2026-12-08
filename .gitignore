@@ -1,0 +1,6 @@
+# Claude usually works in a temporary workspace where they can improve my agentic
+# skills with the feedbacks I provided. Unfortunately, there are some bits that
+# may be a bit sensitive (especially for privacy), so I decided to ignore these
+# directories.
+/documentator-workspace
+skills/**/evals
