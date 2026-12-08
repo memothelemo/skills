@@ -1,17 +1,17 @@
 ---
 name: documentator
 description: |
-  Write or revise project documentation, including Markdown documents, docstrings, inline comments,
+  Write or revise project documentation, including Markdown documents, docstrings, doc comments,
   and API references, in a direct, explanatory voice that lets contributors act on it and understand
   the source easily. Use this whenever the user asks to document a project or its code, write or fix
   a Markdown file, explain how something works for contributors, add setup steps, add or improve
-  docstrings and comments, or proofread or clean up existing docs, even if they don't say
+  docstrings or doc comments, or proofread or clean up existing docs, even if they don't say
   "documentation". Also use it to proofread or fix the grammar of other writing, such as an essay,
   an argument, or a message, while keeping the author's voice.
 license: MIT
 metadata:
   author: memothelemo
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Documentator
@@ -175,15 +175,22 @@ Write each statement about behavior directly and on its own. "Sleeps after every
 including the last one." is easier to use than a sentence that chains the behavior to its
 consequence with "so".
 
-Follow the language's conventions and the style already used in the project, such as `///` in Rust,
-TSDoc in TypeScript, or the Google, NumPy, or reST docstring style in Python. Some tools run the
-examples in doc comments, Rust doctests among them, so an example there must compile and behave as
-written.
+Start a value's summary with a noun phrase, such as "Maximum size of a single upload, in bytes",
+and a function's with a verb, such as "Returns..." or "Checks whether...". An event's summary says
+what happened or what was requested: "The upload finished and the server confirmed the checksum."
+Put caveats in a second paragraph, such as when the item returns null, which alternative to prefer,
+or behavior that differs by platform. Use a numbered list when order matters, such as fallback
+priority, and link related items with the doc format's link syntax. Leave out empty tags.
 
-An inline comment explains why the code is written the way it is: a constraint that is not visible
-locally, a workaround with a link to its issue, or the reason an obvious alternative fails. Do not
-narrate what the next line does, because a contributor can read the code, and a narrating comment
-becomes wrong when the code changes.
+Follow the language's conventions and the style already used in the project, such as `///` in Rust,
+TSDoc in TypeScript, GoDoc starting with the identifier's name, or the Google, NumPy, or reST
+docstring style in Python. Some tools run the examples in doc comments, Rust doctests among them, so
+an example there must compile and behave as written.
+
+Inline comments inside code belong to the author's `human-code` skill. If it is not available, keep
+to its core rule: an inline comment explains why the code is written the way it is, such as a constraint
+that is not visible locally or the reason an obvious alternative fails, and does not narrate what
+the next line does.
 
 An API reference covers every public item a contributor or end user may call. Mark deprecated and
 unstable items, name the replacement for a deprecated item, and link related items when choosing
