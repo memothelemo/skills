@@ -12,6 +12,10 @@ them at your own risk.
 |-------|-------------|
 | [`documentator`](skills/documentator/SKILL.md) | This skill allows coding agents to write or revise project documentation, preferably in a third-person view, while maintaining the author's voice and word choices. It also reduces the chance of common AI writing habits, which make my head hurt while reading their documentation. |
 
+When using the `documentator` skill, it is *assumed* that you are responsible for making sure the
+documentation feels right for you, because this skill imitates my documentation style. You are allowed
+to adjust it to your own documentation style for this skill is adaptable to any voice.
+
 ## Requirements
 
 - [Git](https://git-scm.com/downloads)
